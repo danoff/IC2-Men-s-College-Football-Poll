@@ -6,23 +6,73 @@
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg)](https://opensource.org/licenses/MPL-2.0)
 [![Notebooks](https://img.shields.io/badge/notebooks-Jupyter-orange)](https://github.com/danoff/IC2-Men-s-College-Football-Poll/tree/main/notebooks)
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
-[![Last Updated](https://img.shields.io/badge/updated-May%202026-blue)]()
+[![Last Updated](https://img.shields.io/badge/updated-December%202026-blue)]()
 [![GitHub Issues](https://img.shields.io/github/issues/danoff/IC2-Men-s-College-Football-Poll)](https://github.com/danoff/IC2-Men-s-College-Football-Poll/issues)
 [![GitHub Stars](https://img.shields.io/github/stars/danoff/IC2-Men-s-College-Football-Poll)](https://github.com/danoff/IC2-Men-s-College-Football-Poll/stargazers)
 
 This project is licensed under the [Mozilla Public License 2.0](https://github.com/danoff/IC2-Men-s-College-Football-Poll/blob/main/LICENSE).
 
-On June 1, 2026 from Charles Jeffrey Danoff and Isaih Battiste will give a presentation about their paper *Design, Deployment, and Evaluation of an Open-Source College Football Championship Prediction Model* at the [3rd International Sports Analytics Conference and Exhibition](https://formal-analysis.com/isace/2026/) (ISACE).
 
-Please [read a PDF version of the preprint here](https://github.com/danoff/IC2-Men-s-College-Football-Poll/blob/main/isace%202026%20submission%20draft%202%20camera%20ready.pdf) on GitHub.
+## Paper
 
-The paper started with this repository for an open-source men's American/gridiron college football 🏈 [CFP](https://en.wikipedia.org/wiki/College_Football_Playoff)-Era (2014–Present) statistical ranking system that provides quantitative rankings. It has  80% Championship Prediction Accuracy. 
+On June 1, 2026 from Charles Jeffrey Danoff and Isaih Battiste gave a presentation about their paper *Design, Deployment, and Evaluation of an Open-Source College Football Championship Prediction Model* at the [3rd International Sports Analytics Conference and Exhibition](https://formal-analysis.com/isace/2026/) (ISACE).
+
+Please [read a PDF version of the preprint here](https://github.com/danoff/IC2-Men-s-College-Football-Poll/blob/main/isace%202026%20submission%20draft%202%20camera%20ready.pdf) in this GitHub repo. You can also [see our slides](https://www.mr.danoff.org/Paper9023-slides.pdf).
+
+The paper started with this repository for an open-source men's American/gridiron college football 🏈 [CFP](https://en.wikipedia.org/wiki/College_Football_Playoff)-Era (2014–Present) statistical ranking system that provides quantitative rankings. Here is the citation for full paper that's part of the book series: Lecture Notes in Computer Science ((LNCS,volume 16610))
+
+> Danoff, C.J., Battiste, C.I. (2026). Design, Deployment, and Evaluation of an Open-Source College Football Championship Prediction Model. In: Liu, Z., Misra, V. (eds) Sports Analytics. ISACE 2026. Lecture Notes in Computer Science, vol 16610. Springer, Cham. https://doi.org/10.1007/978-3-032-27272-0_27
+
+## 2026 Results
+
+### Pre-Playoff Ranking
+
+For the 2026 CFP we ran our model once again using data from [Sports Reference College Football](https://www.sports-reference.com/cfb/schools/).
+
+The data was downloaded on December 18th, 2026 so it has results through December 17th, the day before Indiana played BYU to start this playoff year. We revised the model to also include the 2025 season in training, so it is different than the version included in our paper.
+
+### IC² Men's College Football Poll · Top 20
+
+**Games through December 17, 2026** · The last column shows December 18–20 results with the listed team’s score first.
+
+🟦 **CFP participant** · CFP rank is the committee’s final ranking. Only playoff teams have a seed. NR means not ranked in the committee’s final Top 25.
+
+| IC² rank | Team | IC² score | Win% | SRS | SOS | Profile | CFP rank | Seed | Dec 18–20 result |
+| ---: | :--- | ---: | ---: | ---: | ---: | :---: | ---: | ---: | :--- |
+| 1 | 🟦 **Georgia** | **96.11** | 0.923 | 25.40 | 6.01 | 3/3 | 1 | **1** | First-round bye |
+| 2 | 🟦 **Utah** | **93.36** | 1.000 | 20.22 | 4.15 | 2/3 | 2 | **2** | First-round bye |
+| 3 | 🟦 **Notre Dame** | **86.32** | 0.917 | 21.63 | 3.71 | 2/3 | 3 | **3** | First-round bye |
+| 4 | 🟦 **Texas** | **78.48** | 0.769 | 20.40 | 11.40 | 2/3 | 5 | **5** | **W 44–18** vs. Boise State |
+| 5 | 🟦 **Wake Forest** | **69.58** | 0.923 | 18.53 | 1.68 | 1/3 | 4 | **4** | First-round bye |
+| 6 | 🟦 **Tennessee** | **59.79** | 0.833 | 18.26 | 5.35 | 1/3 | 6 | **6** | **L 24–25** vs. Iowa |
+| 7 | 🟦 **Miami (FL)** | **53.77** | 0.846 | 17.63 | 4.02 | 0/3 | 7 | **7** | **W 35–33** vs. Texas Tech (2OT) |
+| 8 | 🟦 **Indiana** | **42.55** | 0.846 | 15.86 | 3.71 | 0/3 | 9 | **9** | **L 21–31** vs. BYU |
+| 9 | 🟦 **Texas Tech** | **39.05** | 0.846 | 15.63 | 3.24 | 0/3 | 10 | **10** | **L 33–35** vs. Miami (2OT) |S
+| 10 | Alabama | **38.98** | 0.750 | 18.41 | 6.07 | 1/3 | 13 | — | **W 37–27** vs. Cincinnati |
+| 11 | 🟦 **BYU** | **37.79** | 0.833 | 14.90 | 4.57 | 0/3 | 8 | **8** | **W 31–21** vs. Indiana |
+| 12 | 🟦 **Iowa** | **36.10** | 0.833 | 15.96 | 3.05 | 0/3 | 11 | **11** | **W 25–24** vs. Tennessee |
+| 13 | USC | **19.00** | 0.750 | 13.56 | 6.39 | 1/3 | 12 | — | — |
+| 14 | Ohio State | **15.39** | 0.667 | 16.46 | 7.04 | 1/3 | 20 | — | — |
+| 15 | UCLA | **14.84** | 0.769 | 13.17 | 4.17 | 0/3 | 15 | — | — |
+| 16 | Ole Miss | **13.04** | 0.667 | 15.36 | 7.28 | 1/3 | 21 | — | — |
+| 17 | Oregon | **10.17** | 0.667 | 14.34 | 7.00 | 1/3 | 17 | — | — |
+| 18 | Oklahoma | **8.58** | 0.667 | 12.06 | 8.56 | 1/3 | 14 | — | — |
+| 19 | Houston | **8.46** | 0.750 | 11.22 | 4.31 | 0/3 | 18 | — | — |
+| 20 | 🟦 **Boise State** | **7.33** | 0.846 | 10.58 | -1.65 | 0/3 | NR | **12** | **L 18–44** vs. Texas |
+
+**Profile** counts how many of the three champion thresholds a team meets. IC² scores are rounded to two decimals. A dash in the results column means no game that weekend. Alabama beat Cincinnati in the Gasparilla Bowl.
+
+Sources: [CFP rankings](https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff) · [CFP bracket and results](https://collegefootballplayoff.com/sports/2026/8/9/bracket) · [Gasparilla Bowl](https://en.wikipedia.org/wiki/2026_Gasparilla_Bowl)
+
 
 ## Community
 
 N.B. Some Reddit posts may not currently be viewable.
 
 Read more details and join the community discussion!
+
+6/5/2026
+- Posted about [presenting at the conference](https://lnkd.in/p/gizKPUvq) on LinkedIn 
 
 12/30/2025
 - Posted [new ranking on Bluesky](https://bsky.app/profile/teachinglaboratory.bsky.social/post/3mbb2ixk4dk2s) ahead of quarterfinal
