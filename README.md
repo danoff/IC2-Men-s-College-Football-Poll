@@ -31,6 +31,8 @@ For the 2026 CFP we ran our model once again using data from [Sports Reference C
 
 The data was downloaded on December 18th, 2026 so it has results through December 17th, the day before Indiana played BYU to start this playoff year. We revised the model to also include the 2025 season in training, so it is different than the version included in our paper.
 
+You can download the [https://github.com/danoff/IC2-Men-s-College-Football-Poll/blob/main/2026-results-dec-17-data.ipynb](model code) and [https://github.com/danoff/IC2-Men-s-College-Football-Poll/blob/main/csv-for-model-with-2025-final-data-and-2026-through-dec-17.csv](data file) from this repository.
+
 ### IC² Men's College Football Poll · Top 20
 
 **Games through December 17, 2026** · The last column shows December 18–20 results with the listed team’s score first.
