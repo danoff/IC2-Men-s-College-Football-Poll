@@ -39,7 +39,7 @@ You can download the [model code](https://github.com/danoff/IC2-Men-s-College-Fo
 
 🟦 **CFP participant** · CFP rank is the committee’s final ranking. Only playoff teams have a seed. NR means not ranked in the committee’s final Top 25.
 
-| IC² rank | Team | IC² score | Win% | SRS | SOS | Profile | CFP rank | Seed | Dec 18–20 result |
+| IC² rank | Team | IC² score | Win% | SRS | SOS | Profile | CFP rank | Seed | Dec 18–19 result |
 | ---: | :--- | ---: | ---: | ---: | ---: | :---: | ---: | ---: | :--- |
 | 1 | 🟦 **Georgia** | **96.11** | 0.923 | 25.40 | 6.01 | 3/3 | 1 | **1** | First-round bye |
 | 2 | 🟦 **Utah** | **93.36** | 1.000 | 20.22 | 4.15 | 2/3 | 2 | **2** | First-round bye |
